@@ -1,0 +1,74 @@
+{
+  "martin-beuth": {
+    "name": "Martin Beuth",
+    "role": "Managing Director",
+    "photos": [
+      "https://ivyconstructions.com.au/wp-content/uploads/2024/08/MB1.jpg",
+      "https://ivyconstructions.com.au/wp-content/uploads/2022/09/Ivy-Constuctions-Green-With-Boarder-Smallest.jpg",
+      "https://ivyconstructions.com.au/wp-content/uploads/elementor/thumbs/MB1-rmltbj7bi077de1rc4x6uw4nx9sg9im8go4p2bktxk.jpg"
+    ]
+  },
+  "hugo-beresford": {
+    "name": "Hugo Beresford",
+    "role": "Construction Director",
+    "photos": [
+      "https://ivyconstructions.com.au/wp-content/uploads/2024/08/HB1-819x1024.jpg",
+      "https://ivyconstructions.com.au/wp-content/uploads/2022/09/Ivy-Constuctions-Green-With-Boarder-Smallest.jpg",
+      "https://ivyconstructions.com.au/wp-content/uploads/2024/08/HB1-scaled.jpg"
+    ]
+  },
+  "skye-hartcher": {
+    "name": "Skye Hartcher",
+    "role": "Project Manager",
+    "photos": [
+      "https://ivyconstructions.com.au/wp-content/uploads/2026/04/SH1-819x1024.jpg",
+      "https://ivyconstructions.com.au/wp-content/uploads/2022/09/Ivy-Constuctions-Green-With-Boarder-Smallest.jpg",
+      "https://ivyconstructions.com.au/wp-content/uploads/2026/04/SH1-scaled.jpg"
+    ]
+  },
+  "elementor-988184": {
+    "name": "Jeremy Birthisel",
+    "role": "Senior Project Coordinator",
+    "photos": [
+      "https://ivyconstructions.com.au/wp-content/uploads/2026/04/JB1-819x1024.jpg",
+      "https://ivyconstructions.com.au/wp-content/uploads/2022/09/Ivy-Constuctions-Green-With-Boarder-Smallest.jpg",
+      "https://ivyconstructions.com.au/wp-content/uploads/2026/04/JB1-scaled.jpg"
+    ]
+  },
+  "timothy-jurcic": {
+    "name": "Timothy Jurcic",
+    "role": "Junior Project Coordinator",
+    "photos": [
+      "https://ivyconstructions.com.au/wp-content/uploads/2026/04/TJ1-819x1024.jpg",
+      "https://ivyconstructions.com.au/wp-content/uploads/2022/09/Ivy-Constuctions-Green-With-Boarder-Smallest.jpg",
+      "https://ivyconstructions.com.au/wp-content/uploads/2026/04/TJ1-scaled.jpg"
+    ]
+  },
+  "stefan-paklovic": {
+    "name": "Stefan Paklovic",
+    "role": "Estimator",
+    "photos": [
+      "https://ivyconstructions.com.au/wp-content/uploads/2026/04/SP1-819x1024.jpg",
+      "https://ivyconstructions.com.au/wp-content/uploads/2022/09/Ivy-Constuctions-Green-With-Boarder-Smallest.jpg",
+      "https://ivyconstructions.com.au/wp-content/uploads/2026/04/SP1-scaled.jpg"
+    ]
+  },
+  "lexie-sun": {
+    "name": "Lexie Sun",
+    "role": "Graduate Project Coordinator",
+    "photos": [
+      "https://ivyconstructions.com.au/wp-content/uploads/2026/04/LS1-819x1024.jpg",
+      "https://ivyconstructions.com.au/wp-content/uploads/2022/09/Ivy-Constuctions-Green-With-Boarder-Smallest.jpg",
+      "https://ivyconstructions.com.au/wp-content/uploads/2026/04/LS1-scaled.jpg"
+    ]
+  },
+  "shane-kercheval": {
+    "name": "Shane Kercheval",
+    "role": "Site Manager",
+    "photos": [
+      "https://ivyconstructions.com.au/wp-content/uploads/2026/04/SKe1-819x1024.jpg",
+      "https://ivyconstructions.com.au/wp-content/uploads/2022/09/Ivy-Constuctions-Green-With-Boarder-Smallest.jpg",
+      "https://ivyconstructions.com.au/wp-content/uploads/2026/04/SKe1-scaled.jpg"
+    ]
+  }
+}

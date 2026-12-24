@@ -1,0 +1,6 @@
+{
+  "name": "Ivy Constructions Australia",
+  "description": "Premium editorial architectural website for Ivy Constructions Australia Pty Ltd – specialists in heritage restoration, refurbishment, remediation, and commercial construction since 2010.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
